@@ -19,12 +19,12 @@
 </p>
 
 <!-- BEGIN YOUTUBE-CARDS -->
+[![Hard Drive pricing has gotten bad.](https://ytcards.demolab.com/?id=xDVEkLyAAxE&title=Hard+Drive+pricing+has+gotten+bad.&lang=en&timestamp=1795828309&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Hard Drive pricing has gotten bad.")](https://www.youtube.com/watch?v=xDVEkLyAAxE)
 [![Time for a LiFePO4 UPS? OUPES UPS1200](https://ytcards.demolab.com/?id=qruAdLiWYoc&title=Time+for+a+LiFePO4+UPS%3F+OUPES+UPS1200&lang=en&timestamp=1792717833&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Time for a LiFePO4 UPS? OUPES UPS1200")](https://www.youtube.com/watch?v=qruAdLiWYoc)
 [![Eight years in America. Time to go home.](https://ytcards.demolab.com/?id=sQ2hl0YmEbc&title=Eight+years+in+America.+Time+to+go+home.&lang=en&timestamp=1792036328&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Eight years in America. Time to go home.")](https://www.youtube.com/watch?v=sQ2hl0YmEbc)
 [![Homelab Hardware Tour 2026 Edition](https://ytcards.demolab.com/?id=vktLEFH7t7c&title=Homelab+Hardware+Tour+2026+Edition&lang=en&timestamp=1787255062&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Homelab Hardware Tour 2026 Edition")](https://www.youtube.com/watch?v=vktLEFH7t7c)
 [![I Finally Sorted Out My Box of Mystery USB Cables](https://ytcards.demolab.com/?id=SyexqtQBpDI&title=I+Finally+Sorted+Out+My+Box+of+Mystery+USB+Cables&lang=en&timestamp=1785694975&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "I Finally Sorted Out My Box of Mystery USB Cables")](https://www.youtube.com/watch?v=SyexqtQBpDI)
 [![Jellyfin Just Lost Its Project Leader. What Happens Next?](https://ytcards.demolab.com/?id=6lZJXmB3x20&title=Jellyfin+Just+Lost+Its+Project+Leader.+What+Happens+Next%3F&lang=en&timestamp=1784673384&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Jellyfin Just Lost Its Project Leader. What Happens Next?")](https://www.youtube.com/watch?v=6lZJXmB3x20)
-[![New gear day! A Tour of My YouTube Recording Setup](https://ytcards.demolab.com/?id=7YaKLzjrUL8&title=New+gear+day%21+A+Tour+of+My+YouTube+Recording+Setup&lang=en&timestamp=1784074954&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "New gear day! A Tour of My YouTube Recording Setup")](https://www.youtube.com/watch?v=7YaKLzjrUL8)
 <!-- END YOUTUBE-CARDS -->
 #
 
